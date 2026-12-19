@@ -155,7 +155,7 @@ if "submitted" not in st.session_state:
 
 st.markdown("""
 <div class="hero">
-    <h1>🛍️ ImpulseCheck</h1>
+    <h1>🛍️ YRW2BT?</h1>
     <p>Understand the factors influencing your
     unplanned online shopping decisions.</p>
     <p>Take a moment to reflect on your most
