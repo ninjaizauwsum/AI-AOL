@@ -7,7 +7,7 @@ import pandas as pd
 # -----------------------------------------
 
 st.set_page_config(
-    page_title="ImpulseCheck",
+    page_title="YRW2BT?",
     page_icon="🛍️",
     layout="centered"
 )
